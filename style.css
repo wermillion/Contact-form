@@ -1,0 +1,32 @@
+.main-container{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 90%;
+    max-width: 600px;
+    margin: 70px auto;
+    padding: 60px;
+    background-color: rgb(249, 219, 228);
+    color:black;
+    border-radius: 30px;
+    box-sizing: border-box;
+}
+
+.main-container h2{
+    text-align: center;
+    text-decoration: underline;
+
+}
+
+#name, #surname, #email, #message{
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 600px) {
+
+    .main-container {
+        width: 100%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+}
